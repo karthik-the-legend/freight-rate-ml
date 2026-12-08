@@ -1,0 +1,22 @@
+{
+  "train_rows": 48000,
+  "train_dates": "2025-01-01 to 2025-10-31",
+  "validation_rows": 12000,
+  "validation_dates": "2025-11-01 to 2025-12-31",
+  "missing_weight_train": 300,
+  "negative_weight_train": 292,
+  "missing_market_index_train": 374,
+  "corrupted_labels_train": 677,
+  "corrupted_labels_pct": 1.41,
+  "unseen_cities_in_validation": [
+    "Allentown",
+    "Charlotte",
+    "Chicago",
+    "Jackson",
+    "Knoxville",
+    "Laredo",
+    "Norfolk",
+    "San Diego"
+  ],
+  "validation_rows_touching_unseen_city": 1447
+}

@@ -1,0 +1,72 @@
+{
+  "mape_clean_by_fold": {
+    "Baseline: median $/mile": {
+      "F1": 9.028,
+      "F2": 9.353,
+      "F3": 9.267,
+      "F4": 9.011,
+      "mean": 9.165
+    },
+    "Baseline: log-linear": {
+      "F1": 2.95,
+      "F2": 2.753,
+      "F3": 2.608,
+      "F4": 2.564,
+      "mean": 2.719
+    },
+    "GBM, no time handling": {
+      "F1": 3.0,
+      "F2": 3.167,
+      "F3": 2.479,
+      "F4": 2.645,
+      "mean": 2.823
+    },
+    "GBM + linear trend": {
+      "F1": 3.019,
+      "F2": 3.079,
+      "F3": 1.327,
+      "F4": 1.285,
+      "mean": 2.178
+    },
+    "GBM + linear day component": {
+      "F1": 2.366,
+      "F2": 2.312,
+      "F3": 1.512,
+      "F4": 1.508,
+      "mean": 1.925
+    },
+    "GBM hybrid (final)": {
+      "F1": 2.608,
+      "F2": 2.38,
+      "F3": 1.26,
+      "F4": 1.283,
+      "mean": 1.882
+    },
+    "Final w/o outlier removal": {
+      "F1": 3.41,
+      "F2": 3.235,
+      "F3": 2.79,
+      "F4": 2.679,
+      "mean": 3.029
+    },
+    "Final w/o lane encoding": {
+      "F1": 2.754,
+      "F2": 2.569,
+      "F3": 1.291,
+      "F4": 1.311,
+      "mean": 1.981
+    }
+  },
+  "unseen_city": {
+    "lanes of seen cities": {
+      "MAE": 28.85,
+      "MAPE_%": 1.279,
+      "bias_%": -0.249
+    },
+    "lanes touching unseen city": {
+      "MAE": 36.874,
+      "MAPE_%": 1.649,
+      "bias_%": -0.63
+    }
+  }
+}
